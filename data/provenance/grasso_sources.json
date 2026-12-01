@@ -1,0 +1,57 @@
+{
+  "study": "GSE35988",
+  "source_date": "2026-11-20",
+  "paper": "https://doi.org/10.1038/nature11125",
+  "supplement_methods": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3396711.1/NIHMS368879-supplement-1.pdf",
+  "sources": [
+    {
+      "platform": "GPL6480",
+      "role": "expression",
+      "file": "GSE35988-GPL6480_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE35nnn/GSE35988/matrix/GSE35988-GPL6480_series_matrix.txt.gz",
+      "bytes": 17736165,
+      "sha256": "83d8fdf85758e46e84a02ddaa9a34ee458e7c148af171013386cc4ea7313972f"
+    },
+    {
+      "platform": "GPL6480",
+      "role": "platform",
+      "file": "GPL6480.soft",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6480&targ=self&form=text&view=full",
+      "bytes": 26428896,
+      "sha256": "a3d870bec1e6805739db1b6001b500965714023c00915c7cc33e0dd07f319581"
+    },
+    {
+      "platform": "GPL6848",
+      "role": "expression",
+      "file": "GSE35988-GPL6848_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE35nnn/GSE35988/matrix/GSE35988-GPL6848_series_matrix.txt.gz",
+      "bytes": 6346145,
+      "sha256": "7970c83ccd6464043d7efb656edf510ae2433db27b9417d3e6eb7176be33fec0"
+    },
+    {
+      "platform": "GPL6848",
+      "role": "platform",
+      "file": "GPL6848.soft",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6848&targ=self&form=text&view=full",
+      "bytes": 25584288,
+      "sha256": "122ffaa14620d04acfd35ba912eb0b6f2441e672bf1ddf5d657a26241caf9e8b"
+    },
+    {
+      "role": "specimens",
+      "file": "NIHMS368879-supplement-2.xlsx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3396711.1/NIHMS368879-supplement-2.xlsx",
+      "bytes": 22188370,
+      "sha256": "cbb38d86082d10bf141b68f273b9c0522ceeb16ceae3f7609a757922af83c855"
+    }
+  ],
+  "bundled_extracts": {
+    "grasso_table_s10.tsv": "bf18b7c00de83900c34e2bd94423cb00a6e04af08321ccf90b7de0d4bda75435",
+    "grasso_agilent_probes.tsv": "9c8ca6b075ac8453c139b7872253de6fe0fba560782706f4de14ea703c04f709"
+  },
+  "notes": [
+    "GEO processed log2 test/reference ratios from two-color Agilent expression arrays; CH1 pooled benign reference, CH2 sample RNA. The two DNA CGH platforms are excluded.",
+    "Grasso et al., Supplementary Methods p. 19: University of Michigan treatment-naive prostatectomy specimens and rapid-autopsy metastatic castration-resistant tumors. Discrete study and institution from Taylor; cross-study personal identifiers are unavailable.",
+    "Supplementary Table 10 identifies individual expression specimens and microarray formats; it does not give a separate donor identifier. Known repeated exome foci in donor WA43, identified on Supplementary p. 3, do not occur on expression arrays.",
+    "Tissue source and treatment apply at study-group level. Supplementary Table 1 has clinical annotations for the exome-sequenced subset; it is not a complete tumor-level covariate table for the expression study."
+  ]
+}

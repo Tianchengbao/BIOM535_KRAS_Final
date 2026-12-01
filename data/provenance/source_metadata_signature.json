@@ -1,0 +1,138 @@
+{
+  "verified_on": "2026-11-04",
+  "sources": [
+    {
+      "file": "GSE21034-GPL10264_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE21nnn/GSE21034/matrix/GSE21034-GPL10264_series_matrix.txt.gz",
+      "provider": "NCBI GEO",
+      "accession": "GSE21034 / GPL10264",
+      "role": "Processed expression matrix and sample metadata",
+      "retrieved_on": "2026-11-04",
+      "bytes": 53091992,
+      "sha256": "f32c801b0ca2b7df7ea7d9da8c339d9e30fc2c6cf7fbe67e2dae57b1c901b6c7"
+    },
+    {
+      "file": "GPL10264_family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL10nnn/GPL10264/soft/GPL10264_family.soft.gz",
+      "provider": "NCBI GEO",
+      "accession": "GPL10264",
+      "role": "Original platform ID-to-RefSeq annotation; family archive also contains sample records",
+      "retrieved_on": "2026-11-04",
+      "bytes": 71751054,
+      "sha256": "b25e0ff65fa43f500ae696efa12b5ea86dc0ab4972a52e13d93418d1f1de04cb"
+    },
+    {
+      "file": "hgnc_complete_set.txt",
+      "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+      "provider": "HGNC",
+      "version": "Download snapshot 2026-11-04",
+      "role": "Approved human gene symbols, RefSeq accessions, previous and alias symbols",
+      "retrieved_on": "2026-11-04",
+      "bytes": 16986126,
+      "sha256": "d93ce6b22d01dc1e1ded28857246951d605ead47ed17ef973ad1142b1d13bed0"
+    },
+    {
+      "file": "h.all.v2026.1.Hs.symbols.gmt",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.1.Hs/h.all.v2026.1.Hs.symbols.gmt",
+      "provider": "Broad Institute MSigDB",
+      "version": "2026.1.Hs",
+      "role": "Versioned Hallmark gene sets; extract prespecified HALLMARK_KRAS_SIGNALING_UP only",
+      "retrieved_on": "2026-11-04",
+      "bytes": 48686,
+      "sha256": "eecaf6dad908334ae885406ec72bdc0646d8917588ed7c219fac92fc5363f596"
+    },
+    {
+      "file": "HALLMARK_KRAS_SIGNALING_UP.json",
+      "url": "https://www.gsea-msigdb.org/gsea/msigdb/human/download_geneset.jsp?geneSetName=HALLMARK_KRAS_SIGNALING_UP&fileType=json",
+      "provider": "Broad Institute MSigDB",
+      "version": "Unversioned snapshot 2026-11-04; NOT the primary analysis signature",
+      "role": "Independent validation of gene count and current symbols",
+      "retrieved_on": "2026-11-04",
+      "bytes": 1916,
+      "sha256": "a775db335961e665804f551af1eb4d6b3229fd112ce253b441160b56ca932e56"
+    },
+    {
+      "file": "HALLMARK_KRAS_SIGNALING_UP.source.html",
+      "url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_KRAS_SIGNALING_UP",
+      "provider": "Broad Institute MSigDB",
+      "version": "Snapshot 2026-11-04",
+      "role": "Signature definition and source-publication provenance",
+      "retrieved_on": "2026-11-04",
+      "bytes": 155506,
+      "sha256": "8ccf8999ef9e4948f5aebd269cd9ddb93b3a1235d264354ec6abe20e8921e627"
+    }
+  ],
+  "derived_files": [
+    {
+      "file": "GPL10264_annotation.tsv",
+      "bytes": 727219,
+      "sha256": "67f74ab24d3e97d6393ae76b164e8c8c96d3a3acc1670b65fb33264d69081a9d"
+    },
+    {
+      "file": "platform_gene_mapping.tsv",
+      "bytes": 1696229,
+      "sha256": "b6f0f6e637c12bed7f2a2a021d3bea962484bc99dc736e2d6d6d9009bc2ebb2e"
+    },
+    {
+      "file": "signature_symbol_mapping.tsv",
+      "bytes": 5318,
+      "sha256": "8130456b431283bcac75f1bb7bddf2eaa0d2c5fe177cfef40f33ae2e22bf0570"
+    },
+    {
+      "file": "HALLMARK_KRAS_SIGNALING_UP.v2026.1.Hs.gmt",
+      "bytes": 1315,
+      "sha256": "94521b31802f5f1e6767d93ac2e74d361fc1f143dcea6700b20a097427b0f7e6"
+    },
+    {
+      "file": "HALLMARK_KRAS_SIGNALING_UP.v2026.1.Hs.resolved.json",
+      "bytes": 2840,
+      "sha256": "2ab1b469b17363eeb826b918e26a91d7a555c0ea79d3915a962e9b4466bc7c12"
+    },
+    {
+      "file": "annotation_mapping_summary.json",
+      "bytes": 979,
+      "sha256": "b33fb8a2cd8016931e5c8c74834bfd3ad9597296a878375f208dac63b81f24ff"
+    }
+  ],
+  "processing_metadata": "GEO sample metadata states GCOS1.4 quantification; Aroma Affymetrix standard RMA background adjustment and quantile normalization. Deposited values are positive linear-scale intensities; inspect scale before log2 transformation. ssGSEA ranks are invariant to strictly monotone log2 transformation.",
+  "platform_annotation": "GPL10264 arbitrary ID indexes map to GB_ACC RefSeq accessions, not HGNC symbols.43,419 rows.",
+  "mapping_rule": "Exact version-stripped RefSeq accessions joined to approved HGNC records. Assign only uniquely mapped genes. Exclude4 ambiguous probes and all unmapped probes. Do not use aliases to resolve ambiguous RefSeq mappings.",
+  "signature_rule": "Versioned2026.1.Hs GMT; keep200 original genes. Resolve only approved symbols or unique HGNC previous/alias symbols; IL1RL2 maps toIL36R.176/200 signature genes represented after mapping.",
+  "signature_definition": "Genes up-regulated by KRAS activation. A transferable transcriptional signature, not a direct measurement of KRAS mutation, biochemical activity, dependency, or drug sensitivity.",
+  "citations": [
+    {
+      "title": "Taylor et al. Integrative genomic profiling of human prostate cancer",
+      "doi": "10.1016/j.ccr.2010.05.026",
+      "pmid": "20579941",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20579941/"
+    },
+    {
+      "title": "Liberzon et al. The Molecular Signatures Database Hallmark Gene Set Collection",
+      "pmid": "26771021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26771021/"
+    },
+    {
+      "title": "HGNC download files overview",
+      "url": "https://www.genenames.org/download/"
+    },
+    {
+      "title": "MSigDB2026.1.Hs release",
+      "url": "https://docs.gsea-msigdb.org/MSigDB/Release_Notes/MSigDB_2026.1.Hs/"
+    }
+  ],
+  "actual_acquisition_notes": [
+    "GEO web accession page returned bot verification; the official NCBI FTP-over-HTTPS source worked.",
+    "The old HGNC EBI FTP path returned404; official HGNC documentation provides the Google Cloud Storage URL used here.",
+    "MSigDB webpage download links resolved incorrectly via web wrapper; using the official absolute human/download_geneset.jsp URL worked. A versioned Broad Institute Hallmark GMT was then used as the primary pinned source."
+  ],
+  "reference_snapshots": [
+    {
+      "file": "data/reference/hgnc_complete_set.2026-11-04.txt.gz",
+      "bytes": 4061241,
+      "sha256": "f1d37e6c3a88b234529944b8d78af98ff52d3a8c8f89c6324eaac63ebc953cca",
+      "uncompressed_file": "hgnc_complete_set.txt",
+      "uncompressed_sha256": "d93ce6b22d01dc1e1ded28857246951d605ead47ed17ef973ad1142b1d13bed0",
+      "note": "Deterministic gzip of exact official HGNC download snapshot dated2026-11-04; current upstream URL is mutable."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+data/cache/
+results/part1/gene_expression.tsv.gz
+local_only/

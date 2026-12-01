@@ -1,0 +1,20 @@
+{
+  "accessed": "2026-11-20",
+  "study": "Taylor et al. Cancer Cell 2010, Table S1",
+  "paper": "https://doi.org/10.1016/j.ccr.2010.05.026",
+  "repeat_donor_note": "Parent cohort, Table 1 footnotes a and b",
+  "source": {
+    "file": "Taylor_2010_table_S1.xls",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1535610810002382-mmc2.xls",
+    "bytes": 185344,
+    "sha256": "2d1039003458edf48f31f23b1421f86b89250a0463f3dbff45361b884681a235"
+  },
+  "extracted": {
+    "file": "taylor_table_s1_extract.tsv",
+    "sha256": "ae46e92e2d933770c431f4d76cb471bd962b1cfb9eedbbb2b66d10e603f9bd07",
+    "bytes": 10323,
+    "worksheet": "Table S1",
+    "fields": ["Sample ID", "Type", "MetSite", "DxAge", "BxGGS", "HormTx", "ChemoTx", "MetsEvent"],
+    "rows": "218 PCA-numbered tumor specimens. Numerical cells written to at most six decimal places. Treatment strings are clinical annotations; NA and treatment timing are ambiguous."
+  }
+}

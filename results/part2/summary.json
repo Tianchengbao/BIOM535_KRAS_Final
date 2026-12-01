@@ -1,0 +1,14 @@
+{
+  "signature_g": -1.0101068024482613,
+  "signature_genes": 176,
+  "n_matched_sets": 1000,
+  "matched_at_least_as_extreme": 479,
+  "fraction_at_least_as_extreme": 0.479,
+  "add_one_tail_fraction": 0.47952047952047955,
+  "control_g_median": -0.9895678181887215,
+  "control_g_central_95pct": [
+    -1.8906814830585223,
+    -0.24981955590381139
+  ],
+  "matching_seed": 53502
+}

@@ -1,0 +1,76 @@
+{
+  "cai": {
+    "raw_matrix_shape": [
+      18288,
+      55
+    ],
+    "all_sample_groups": {
+      "Metastatic": 29,
+      "Primary": 22,
+      "Excluded": 4
+    },
+    "fraction_missing_probes_range": [
+      0.0,
+      0.0
+    ],
+    "tumor_intensity_min_median_max": [
+      10.0,
+      41.855484,
+      16000.0
+    ],
+    "genes_after_collapse": 10967,
+    "n_genes": 10958,
+    "n_tumors": 51,
+    "mapped_probes": 16404,
+    "signature_coverage": 0.88,
+    "analysis_unit": "specimen code",
+    "replication_rule": "Coverage >=70% and upper Welch 95% CI <0",
+    "replication_criterion_met": false,
+    "drop_up_to_three_metastatic_point_difference_range": [
+      -6.555204479944557,
+      117.64992467292406
+    ]
+  },
+  "grasso_GPL6480": {
+    "raw_matrix_shape": [
+      41000,
+      88
+    ],
+    "all_sample_groups": {
+      "Primary": 49,
+      "Metastatic": 27,
+      "Benign": 12
+    },
+    "fraction_missing_probes_range": [
+      0.07878048780487805,
+      0.24124390243902438
+    ],
+    "genes_after_collapse": 18939,
+    "n_genes": 15404,
+    "n_tumors": 76,
+    "mapped_probes": 30185,
+    "signature_coverage": 0.885,
+    "analysis_unit": "specimen"
+  },
+  "grasso_GPL6848": {
+    "raw_matrix_shape": [
+      41000,
+      34
+    ],
+    "all_sample_groups": {
+      "Benign": 16,
+      "Primary": 10,
+      "Metastatic": 8
+    },
+    "fraction_missing_probes_range": [
+      0.10729268292682927,
+      0.5002439024390244
+    ],
+    "genes_after_collapse": 18939,
+    "n_genes": 11664,
+    "n_tumors": 18,
+    "mapped_probes": 30185,
+    "signature_coverage": 0.675,
+    "analysis_unit": "specimen"
+  }
+}

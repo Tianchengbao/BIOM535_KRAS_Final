@@ -1,0 +1,160 @@
+{
+  "primary": {
+    "n_primary": 131,
+    "n_metastatic": 19,
+    "mean_primary": 778.6174431245294,
+    "mean_metastatic": 328.84968699914924,
+    "sd_primary": 431.24729357051905,
+    "sd_metastatic": 520.1045553162534,
+    "mean_difference": -449.7677561253801,
+    "standard_error": 125.12774731290209,
+    "ci_low": -709.4477702439888,
+    "ci_high": -190.08774200677146,
+    "welch_df": 21.73872668959444,
+    "t_statistic": -3.594468579384422,
+    "p_value": 0.0016359983608935542,
+    "g": -1.0101068024482607,
+    "g_low": -1.5817949966211935,
+    "g_high": -0.4859273387872287,
+    "matched_genes": 176,
+    "total_signature_genes": 200,
+    "expression_gene_universe": 17529
+  },
+  "sensitivity": {
+    "mann_whitney_u": 620.0,
+    "mann_whitney_p": 0.000421990670615113,
+    "bootstrap_mean_difference_ci": [
+      -684.320642905544,
+      -215.17855485783795
+    ],
+    "leave_one_out_difference_range": [
+      -513.28005972117,
+      -398.31603303694186
+    ],
+    "mean_probe_collapse": {
+      "n_primary": 131,
+      "n_metastatic": 19,
+      "mean_primary": 778.4062458115874,
+      "mean_metastatic": 328.65063094659666,
+      "sd_primary": 431.26920742011674,
+      "sd_metastatic": 520.124850735563,
+      "mean_difference": -449.7556148649907,
+      "standard_error": 125.13276382581647,
+      "ci_low": -709.4459756242101,
+      "ci_high": -190.06525410577137,
+      "welch_df": 21.73881825932808,
+      "t_statistic": -3.594227451821059,
+      "p_value": 0.0016369365623645669
+    },
+    "grade_HC3": {
+      "coefficient": -460.27069794077397,
+      "ci_low": -738.3484814645707,
+      "ci_high": -182.19291441697726,
+      "p_value": 0.0011781961636725114,
+      "n": 149
+    },
+    "age_grade_HC3": {
+      "coefficient": -461.2343509156128,
+      "ci_low": -742.6316456434438,
+      "ci_high": -179.8370561877818,
+      "p_value": 0.0013156251127835767,
+      "n": 149
+    },
+    "site_restriction": {
+      "n_primary": 131,
+      "n_metastatic": 17,
+      "mean_primary": 778.6174431245294,
+      "mean_metastatic": 389.67462173531055,
+      "sd_primary": 431.24729357051905,
+      "sd_metastatic": 496.04079381994535,
+      "mean_difference": -388.9428213892188,
+      "standard_error": 126.06966544759317,
+      "ci_low": -652.5598549593067,
+      "ci_high": -125.325787819131,
+      "welch_df": 19.26977891116287,
+      "t_statistic": -3.0851420126192157,
+      "p_value": 0.006021504888647465,
+      "omitted_samples": [
+        "PCA0213",
+        "PCA0215"
+      ]
+    },
+    "possible_repeat_donors": {
+      "scenarios": [
+        {
+          "omitted_primary": 0,
+          "omitted_metastatic": 0,
+          "min_difference": -449.76775612538023,
+          "max_difference": -449.76775612538023
+        },
+        {
+          "omitted_primary": 1,
+          "omitted_metastatic": 0,
+          "min_difference": -458.99861014652225,
+          "max_difference": -441.572870925113
+        },
+        {
+          "omitted_primary": 0,
+          "omitted_metastatic": 1,
+          "min_difference": -513.2800597211701,
+          "max_difference": -398.316033036942
+        },
+        {
+          "omitted_primary": 1,
+          "omitted_metastatic": 1,
+          "min_difference": -522.5109137423121,
+          "max_difference": -390.12114783667477
+        },
+        {
+          "omitted_primary": 0,
+          "omitted_metastatic": 2,
+          "min_difference": -562.5185877591437,
+          "max_difference": -349.1631640650436
+        }
+      ],
+      "contrast_range": [
+        -562.5185877591437,
+        -349.1631640650436
+      ]
+    },
+    "approximate_80percent_power_minimum_detectable_d": 0.7174754255051562
+  },
+  "qc": {
+    "raw_matrix_shape": [
+      43419,
+      185
+    ],
+    "all_sample_groups": {
+      "Primary": 131,
+      "Excluded": 35,
+      "Metastatic": 19
+    },
+    "fraction_missing_probes_range": [
+      0.0,
+      0.0
+    ],
+    "tumor_intensity_min_median_max": [
+      10.2890243530273,
+      203.4507369995115,
+      30762.052734375
+    ],
+    "genes_after_collapse": 17529,
+    "n_genes": 17529,
+    "n_tumors": 150,
+    "mapped_probes": 17603,
+    "flagged_samples": []
+  },
+  "ssgsea_parameters": {
+    "sample_norm_method": "rank",
+    "correl_norm_type": "rank",
+    "weight": 0.25,
+    "min_size": 15,
+    "max_size": 500,
+    "permutation_num": 0,
+    "threads": 1,
+    "seed": 5350,
+    "no_plot": true
+  },
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 5350
+}

@@ -1,0 +1,27 @@
+{
+  "retrieved_on": "2026-11-04",
+  "source_repository": "https://github.com/cBioPortal/datahub",
+  "revision": "860b63a7f2d23540c94e25dd35302e133c29f48b",
+  "study": "prad_mskcc",
+  "study_pmid": "20579941",
+  "file": "prad_mskcc_clinical_sample.txt",
+  "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/860b63a7f2d23540c94e25dd35302e133c29f48b/public/prad_mskcc/data_clinical_sample.txt",
+  "sha256": "583462c2097f8548f4375c83f1421b61d10f6a60adb5d3bab0911836c1e8cc1a",
+  "bytes": 34022,
+  "geo_tumor_samples_matched": 150,
+  "unique_patient_ids": 150,
+  "additional_files": [
+    {
+      "file": "prad_mskcc_clinical_patient.txt",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/860b63a7f2d23540c94e25dd35302e133c29f48b/public/prad_mskcc/data_clinical_patient.txt",
+      "sha256": "a3d3cab2f03af9d341991baae453bea283669c2033680e512c7e5e962c1eafb0",
+      "bytes": 10590
+    },
+    {
+      "file": "prad_mskcc_meta_study.txt",
+      "url": "https://raw.githubusercontent.com/cBioPortal/datahub/860b63a7f2d23540c94e25dd35302e133c29f48b/public/prad_mskcc/meta_study.txt",
+      "sha256": "79879d957a1e2e9dc16dcc8120a91152fffb6d416c035085e9f41071240d14d4",
+      "bytes": 591
+    }
+  ]
+}

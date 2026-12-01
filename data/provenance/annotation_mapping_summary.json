@@ -1,0 +1,47 @@
+{
+  "platform_probe_count": 43419,
+  "mapped_probe_count": 17603,
+  "ambiguous_probe_count": 4,
+  "mapped_unique_gene_count": 17529,
+  "signature_original_gene_count": 200,
+  "signature_resolved_gene_count": 200,
+  "signature_represented_gene_count": 176,
+  "signature_missing_genes": [
+    "ADAM17",
+    "AKAP12",
+    "ALDH1A2",
+    "ATG10",
+    "BTBD3",
+    "BTC",
+    "CMKLR1",
+    "CSF2RA",
+    "FBXO4",
+    "FLT4",
+    "GPRC5B",
+    "HDAC9",
+    "IL7R",
+    "JUP",
+    "PEG3",
+    "PTBP2",
+    "RABGAP1L",
+    "SATB1",
+    "SNAP91",
+    "SPARCL1",
+    "SPON1",
+    "SPRY2",
+    "TLR8",
+    "TNFAIP3"
+  ],
+  "signature_symbol_changes": [
+    {
+      "original_symbol": "IL1RL2",
+      "gene_symbol": "IL36R",
+      "symbol_status": "unique_previous_or_alias",
+      "represented_in_mapping": "true"
+    }
+  ],
+  "kras_probe_ids": [
+    "19079"
+  ],
+  "mapping_rule": "Version-stripped exact RefSeq accessions to unique approved HGNC gene; retain missing/ambiguous records"
+}

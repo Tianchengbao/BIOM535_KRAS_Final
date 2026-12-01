@@ -1,0 +1,71 @@
+{
+  "signature": {
+    "path": "data/kras_signature.txt",
+    "sha256": "e23d16e9bb38304e225e21b32e99ae1ce7a4858900aff9ee95c968210f936425",
+    "description": "MSigDB v2026.1.Hs HALLMARK_KRAS_SIGNALING_UP, 200 genes; HGNC-approved symbols; IL1RL2 updated to IL36R."
+  },
+  "taylor_matrix": {
+    "path": "data/cache/GSE21034-GPL10264_series_matrix.txt.gz",
+    "sha256": "f32c801b0ca2b7df7ea7d9da8c339d9e30fc2c6cf7fbe67e2dae57b1c901b6c7",
+    "description": "GSE21034 GPL10264 processed positive linear signal, log2 once.",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE21nnn/GSE21034/matrix/GSE21034-GPL10264_series_matrix.txt.gz"
+  },
+  "taylor_samples": {
+    "path": "data/taylor_samples.tsv",
+    "sha256": "f095af27e34616214c8445b3ef6fdd170e5d3d6e0d22c6a56b18d47b6c0fe23f",
+    "description": "All 185 GEO arrays; tissue groups and biopsy grade from GEO, diagnostic age/site/treatment from original Table S1. Unit is a specimen label, not proof of unique patient."
+  },
+  "taylor_probes": {
+    "path": "data/taylor_probes.tsv",
+    "sha256": "15230d04f852ecd84e176f5d818c3d634e142e928ea79f63778485b0f77bf136",
+    "description": "Unique RefSeq-to-approved-HGNC mapping from GPL10264; ambiguous or unmapped probes excluded."
+  },
+  "cai_matrix": {
+    "path": "data/cache/GSE32269_series_matrix.txt.gz",
+    "sha256": "cd1f5d485cd9d3c4a74483632f96f07e6e922334d3f818ee96af13d9d705ef8e",
+    "description": "GSE32269 GPL96 processed positive linear MAS5 signals, log2 once.",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE32nnn/GSE32269/matrix/GSE32269_series_matrix.txt.gz"
+  },
+  "cai_samples": {
+    "path": "data/cai_samples.tsv",
+    "sha256": "5d5e7da452c3f471de249165a723c0b84f0d04cb0e9ea00ea319d7609fc229d8",
+    "description": "All 55 GEO arrays; six primary A/B pairs share numeric base_code. GSM799482 uses raw filename 419B rather than GEO description typo 418B."
+  },
+  "cai_probes": {
+    "path": "data/cai_probes.tsv",
+    "sha256": "8536f9212e1b6db08bab9b925ce01af85d46c42f95bd0638992b336f0bfc8e73",
+    "description": "GPL96 Gene ID annotation; exactly one Entrez ID and one approved HGNC symbol per retained probe."
+  },
+  "grasso_GPL6480_probes": {
+    "path": "data/grasso_probes.tsv",
+    "sha256": "750e39c1569e0b574c83f046e8ae093cfd016ca2d97322faab64bbe850669116",
+    "description": "Shared GPL6480/GPL6848 non-control Agilent probes with unique approved HGNC Entrez mapping."
+  },
+  "grasso_GPL6848_probes": {
+    "path": "data/grasso_probes.tsv",
+    "sha256": "750e39c1569e0b574c83f046e8ae093cfd016ca2d97322faab64bbe850669116",
+    "description": "Shared GPL6480/GPL6848 non-control Agilent probes with unique approved HGNC Entrez mapping."
+  },
+  "grasso_GPL6480_matrix": {
+    "path": "data/cache/GSE35988-GPL6480_series_matrix.txt.gz",
+    "sha256": "83d8fdf85758e46e84a02ddaa9a34ee458e7c148af171013386cc4ea7313972f",
+    "description": "GSE35988 GPL6480, normalized log2 tumor/common benign reference ratio; no further log transformation.",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE35nnn/GSE35988/matrix/GSE35988-GPL6480_series_matrix.txt.gz"
+  },
+  "grasso_GPL6480_samples": {
+    "path": "data/grasso_GPL6480_samples.tsv",
+    "sha256": "5475671cafaa7d1aea0e465c03548bf6a6c53d47ec8b16d9df1825ace7485430",
+    "description": "All GEO arrays; sample title, group and array format checked against original Table S10. No independent patient crosswalk available."
+  },
+  "grasso_GPL6848_matrix": {
+    "path": "data/cache/GSE35988-GPL6848_series_matrix.txt.gz",
+    "sha256": "7970c83ccd6464043d7efb656edf510ae2433db27b9417d3e6eb7176be33fec0",
+    "description": "GSE35988 GPL6848, normalized log2 tumor/common benign reference ratio; no further log transformation.",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE35nnn/GSE35988/matrix/GSE35988-GPL6848_series_matrix.txt.gz"
+  },
+  "grasso_GPL6848_samples": {
+    "path": "data/grasso_GPL6848_samples.tsv",
+    "sha256": "734b23c89abe5a0b94f43cb85f94686b2985a4c7f22151b1e8c8d698155ac0dc",
+    "description": "All GEO arrays; sample title, group and array format checked against original Table S10. No independent patient crosswalk available."
+  }
+}
